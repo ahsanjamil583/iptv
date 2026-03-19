@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "331851731793",
+    "project_id": "iptv-ac5aa",
+    "storage_bucket": "iptv-ac5aa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:331851731793:android:44f118c416e32d01c5b970",
+        "android_client_info": {
+          "package_name": "com.nimdechavest.iptvplayer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLDapxKkHXVFZiWjGBW7DtMu9KvqOrN6o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

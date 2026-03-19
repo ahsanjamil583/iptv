@@ -1,0 +1,128 @@
+name: quick_iptv_player
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.5.1
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  shelf: ^1.4.0
+  shelf_router: ^1.1.4
+  http: ^1.2.0
+
+  cast:
+    path: plugins/cast
+  # flutter_to_airplay: ^2.0.5 # AirPlay (iOS)
+  # cast: ^1.0.4  # Compatible version
+  # flutter_to_airplay: ^2.0.5
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  fl_pip:
+    path: plugins/fl_pip
+  google_mobile_ads: ^7.0.0 
+  sentry_flutter: ^9.14.0        # Optional - additional crash reporting
+  performance: ^0.1.0+1          # Performance monitoring
+  flutter_image_compress: ^2.4.0 # Memory optimization
+  
+  intl: 0.20.2
+  cupertino_icons: ^1.0.8
+  get: ^4.6.6
+  flutter_svg: ^2.0.10+1
+  control_style: ^0.1.0
+  dio: ^5.7.0
+  fluttertoast: ^9.0.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.4
+  xml2json: ^6.2.5
+  carousel_slider: ^5.0.0
+  cached_network_image: ^3.4.1
+  better_player_plus:
+    path: plugins/better_player_plus
+  # media_kit for iOS MKV playback (AVPlayer doesn't support MKV)
+  media_kit: ^1.1.11
+  media_kit_video: ^2.0.1
+  media_kit_libs_ios_video: ^1.1.4
+  linear_progress_bar: ^3.0.0
+  custom_refresh_indicator: ^4.0.1
+  syncfusion_flutter_sliders: ^32.2.5
+  volume_controller: ^3.4.1
+  side_sheet: ^1.0.4
+  screen_brightness: ^2.0.0+2
+  wakelock_plus: ^1.2.8
+  firebase_core: ^4.5.0
+  firebase_messaging: ^16.1.2
+  firebase_crashlytics: ^5.0.8
+  firebase_analytics: ^12.1.3
+  flutter_launcher_icons: ^0.14.1
+  firebase_remote_config: ^6.2.0
+  connectivity_plus: ^7.0.0
+  open_settings_plus: ^0.4.0
+  firebase_in_app_messaging: ^0.9.0+7
+  flutter_local_notifications: ^18.0.1
+  url_launcher: ^6.3.1
+  in_app_review: ^2.0.10
+  video_thumbnail: ^0.5.3
+  applovin_max: ^4.5.1
+  shared_preferences: ^2.5.3
+  android_intent_plus: ^6.0.0
+  purchases_flutter: ^9.5.0
+  native_device_orientation: ^2.0.3
+
+
+
+dev_dependencies:
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.13
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true  # ✅ Enable iOS icon generation
+  image_path: "assets/images/app_icon.png"
+  adaptive_icon_foreground: "assets/images/app_icon.png"
+  adaptive_icon_background: "#1D2027"
+  remove_alpha_ios: true
+  min_sdk_android: 21
+
+flutter:
+
+  fonts:
+    - family: gimbal
+      fonts:
+        - asset: assets/fonts/Gimbal-Extended.ttf
+    - family: youtubeSans
+      fonts:
+        - asset: assets/fonts/YouTube-Sans.otf
+    - family: youtubeSansBold
+      fonts:
+        - asset: assets/fonts/YouTube-Sans-Bold.otf
+    - family: youtubeSansMedium
+      fonts:
+        - asset: assets/fonts/YouTube-Sans-Medium.otf
+    - family: youtubeSansSemiBold
+      fonts:
+        - asset: assets/fonts/YouTube-Sans-Semibold.otf
+
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/
+    - assets/images/
+    - assets/icons/
+    - assets/icons/drawer_icons/
+    - assets/icons/player_icons/
+    - assets/icons/multiViewIcons/
+
+dependency_overrides:
+  bonsoir: ^5.0.1
+  bonsoir_platform_interface: ^5.0.1
